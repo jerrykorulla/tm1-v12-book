@@ -223,3 +223,6 @@ __marimo__/
 inbox/*
 !inbox/README.md
 !inbox/LOG.md
+
+# Local MCP server config: machine-specific paths, never commit
+.mcp.json
