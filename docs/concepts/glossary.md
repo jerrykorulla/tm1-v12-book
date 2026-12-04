@@ -6,17 +6,23 @@ Address
 Alias
 :   An alternative name for an element, stored as an attribute. Must be unique in the dimension.
 
+Asynchronous request
+:   A REST request sent with the header `Prefer: respond-async`, so the server returns at once and the client collects the result later. See [Asynchronous requests](../rest-api/async-and-batch.md#asynchronous-requests).
+
 Attribute
 :   Extra information stored against each element of a dimension. Can be string, numeric or alias.
 
 Base
 :   The shared, published data in a database, as opposed to the private changes held in a sandbox. `Base` is a reserved name and can't be used for a sandbox.
 
+Batch request
+:   Several REST requests sent together in one HTTP call to `$batch`. See [Batch requests](../rest-api/async-and-batch.md#batch-requests).
+
 Cell
 :   One value in a cube, identified by its address: one element from each of the cube's dimensions.
 
 Cellset
-:   The result of an MDX query or view, held on the server and referred to by an ID. Clients use the ID to read or write its cells. See [Effect on cellset IDs](../rest-api/sandboxes.md#effect-on-cellset-ids).
+:   The result of an MDX query or view, held on the server and referred to by an ID. Clients use the ID to read or write its cells. See [Cellsets](../rest-api/reading-and-writing-cells.md#cellsets).
 
 Change set
 :   A group of cell writes that can be undone together. See [Change sets and undo](../rest-api/sandboxes.md#change-sets-and-undo).
@@ -42,6 +48,9 @@ Database
 Dimension
 :   A list of elements that describe one aspect of data, such as Period or Region.
 
+Edge
+:   One parent-child link in a hierarchy, with its weight. Consolidations are made of edges. See [How the objects fit together](../rest-api/dimensions-and-cubes.md#how-the-objects-fit-together).
+
 Element
 :   One item in a dimension, such as Jan in the Period dimension.
 
@@ -51,6 +60,9 @@ Feeder
 Hierarchy
 :   One arrangement of a dimension's elements into totals. A dimension can have several.
 
+Job
+:   A piece of work running on a TM1 v12 database, such as a process run. Listed and cancelled through `Jobs` in the REST API. See [Jobs](../rest-api/async-and-batch.md#jobs).
+
 Leaf element
 :   An element with no children, at level 0.
 
@@ -59,6 +71,12 @@ Level
 
 MDX
 :   Multidimensional Expressions, a query language for cubes. TM1 uses it for dynamic subsets, MDX views and reports.
+
+OData
+:   The open standard the TM1 REST API follows, which sets how URLs, query options such as `$select` and `$filter`, and JSON responses work. See [REST API basics](../rest-api/basics.md).
+
+Ordinal
+:   A cell's position in a cellset, counting from 0 across the columns first, then down the rows. See [Finding a cell by its ordinal](../rest-api/reading-and-writing-cells.md#finding-a-cell-by-its-ordinal).
 
 PAfE
 :   Planning Analytics for Microsoft Excel, the Excel add-in for TM1.

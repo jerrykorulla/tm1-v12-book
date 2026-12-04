@@ -17,7 +17,7 @@ Each process has four sections that run in order:
 
 A **chore** runs one or more processes in sequence, on a schedule or on demand. Chores are how you automate overnight loads and other routine jobs.
 
-See the [TurboIntegrator](../turbointegrator/index.md) chapter.
+See the [TurboIntegrator](../turbointegrator/index.md) chapter. To create and run processes and chores from code, see [Processes and chores](../rest-api/processes-and-chores.md) in the REST API chapter.
 
 ## Control objects
 
