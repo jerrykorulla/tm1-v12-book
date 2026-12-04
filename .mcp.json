@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "codebase": {
+      "command": "python",
+      "args": [
+        "C:\\Users\\JerryGeorge\\repos\\src\\github.com\\codebase-chat\\server.py",
+        "C:\\Users\\JerryGeorge\\repos\\src\\github.ibm.com\\TM1\\tm1"
+      ]
+    }
+  }
+}
